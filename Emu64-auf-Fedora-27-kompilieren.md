@@ -22,6 +22,7 @@ yum install ffmpeg-devel
 ```
 Nun kann Emu64 kompiliert und installiert werden ...
 ```bash
+cd ~
 git clone https://github.com/ThKattanek/emu64.git
 cd emu64
 mkdir build
