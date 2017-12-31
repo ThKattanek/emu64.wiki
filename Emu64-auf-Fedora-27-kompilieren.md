@@ -1,5 +1,3 @@
-### Diese Seite befindet sich noch im Aufbau !!
-
 Installieren Sie alle folgende Pakete ...
 
 ```bash
