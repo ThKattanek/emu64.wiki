@@ -3,6 +3,22 @@ Installieren Sie alle folgende Pakete ...
 
 ```bash
 apt install
+
+
+    qt-sdk
+    git
+    cmake
+    libsdl2-dev
+    libsdl2-image-dev
+    libquazip-dev
+    libpng-dev
+    libavcodec-dev
+    libavutil-dev
+    libswresample-dev
+    libavformat-dev
+    libswscale-dev
+
+
 ```
 Nun kann Emu64 kompiliert und installiert werden ...
 ```bash
