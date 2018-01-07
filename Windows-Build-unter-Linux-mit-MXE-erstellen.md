@@ -21,14 +21,18 @@ Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * libpng
 * ffmpeg
 
-Nun kann Emu64 für Windows kompiliert und installiert werden ...
+Nun kann Emu64 für Windows kompiliert werden ...
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
 cd emu64
 mkdir build
 cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
-[mxe_pfad]/usr/bin/x86_64-w64-mingw32.shared-cmake 
+[mxe_pfad]/usr/bin/x86_64-w64-mingw32.shared-cmake ..
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
+Folgende cmake Varianten kann man mit MXE verwenden.
+* i686-w64-mingw32.shared-cmake    32Bit Version mir Dynamischen Bibliotheken
+* x86_64-w64-mingw32.shared-cmake  64Bit Version mir Dynamischen Bibliotheken
+* i686-w64-mingw32.static-cmake    32Bit Version mir Statischen Bibliotheken
+* x86_64-w64-mingw32.static-cmake  64Bit Version mir Statischen Bibliotheken
