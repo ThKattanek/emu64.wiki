@@ -29,6 +29,7 @@ cd emu64
 mkdir build
 cd build
 [mxe_pfad]/usr/bin/x86_64-w64-mingw32.shared-cmake ..
+make
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
 Folgende cmake Varianten kann man mit MXE verwenden.
