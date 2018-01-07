@@ -29,6 +29,6 @@ cd emu64
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-[mxe_pfad]/make/usr/bin/x86_64-w64-mingw32.shared-cmake 
+[mxe_pfad]/usr/bin/x86_64-w64-mingw32.shared-cmake 
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
