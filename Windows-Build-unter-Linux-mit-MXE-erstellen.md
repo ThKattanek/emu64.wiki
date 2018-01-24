@@ -22,22 +22,19 @@ Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * ffmpeg
 
 ### Hinweis bei QUAZIP !!
-In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss folgender Weg bestritten werden.
+In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss folgende Datei angepasst werden.
 
-make download-only-quazip
-
-[MXE PATH]/src/quazip.mk editieren
-
-$(PKG)_DEPS     := cc qtbase zlib   --> qtbase durch qt ersetzen
-$(PKG)_DEPS     := cc qt zlib
-
-und
-
-cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt5/bin/qmake' '$(SOURCE_DIR)' \
-nach
-cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt/bin/qmake' '$(SOURCE_DIR)' \
-
-
+[mxe_pfad]/src/quazip.mk
+```bash
+[ALT] $(PKG)_DEPS     := cc qtbase zlib
+[NEU] $(PKG)_DEPS     := cc qt zlib
+```
+sowie
+```bash
+[ALT] cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt5/bin/qmake' '$(SOURCE_DIR)' \
+[NEU] cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt/bin/qmake' '$(SOURCE_DIR)' \
+```
+Erst danach quazip mit MXE erstellen.
 
 Nun kann Emu64 für Windows kompiliert werden ...
 ```bash
@@ -51,7 +48,7 @@ make
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
 Folgende cmake Varianten kann man mit MXE verwenden.
-* i686-w64-mingw32.shared-cmake    32Bit Version mir Dynamischen Bibliotheken
-* x86_64-w64-mingw32.shared-cmake  64Bit Version mir Dynamischen Bibliotheken
-* i686-w64-mingw32.static-cmake    32Bit Version mir Statischen Bibliotheken
-* x86_64-w64-mingw32.static-cmake  64Bit Version mir Statischen Bibliotheken
+* i686-w64-mingw32.shared-cmake    32Bit Version mit dynamisch gelinkten Bibliotheken
+* x86_64-w64-mingw32.shared-cmake  64Bit Version mit dynamisch gelinkten Bibliotheken
+* i686-w64-mingw32.static-cmake    32Bit Version mit statisch gelinkten Bibliotheken
+* x86_64-w64-mingw32.static-cmake  64Bit Version mit statisch gelinkten Bibliotheken
