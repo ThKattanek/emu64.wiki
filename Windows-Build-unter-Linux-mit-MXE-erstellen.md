@@ -17,9 +17,27 @@ Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
 * sdl2
 * sdl2_image
-* quazip
+* quazip (Hinweis unten beachten !!)
 * libpng
 * ffmpeg
+
+### Hinweis bei QUAZIP !!
+In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss folgender Weg bestritten werden.
+
+make download-only-quazip
+
+[MXE PATH]/src/quazip.mk editieren
+
+$(PKG)_DEPS     := cc qtbase zlib   --> qtbase durch qt ersetzen
+$(PKG)_DEPS     := cc qt zlib
+
+und
+
+cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt5/bin/qmake' '$(SOURCE_DIR)' \
+nach
+cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt/bin/qmake' '$(SOURCE_DIR)' \
+
+
 
 Nun kann Emu64 für Windows kompiliert werden ...
 ```bash
