@@ -1,16 +1,7 @@
 ### Diese Seite befindet sich noch im Aufbau
-Installieren Sie bitte MXE auf ihr System. Folgen Sie dazu den Anweisungen auf der MXE Homepage ...
+Installieren Sie bitte MXE auf ihren System. Folgen Sie dazu den Anweisungen auf der MXE Homepage ...
 
 [MXE Introduction](http://mxe.cc/#introduction)
-
-Beispiel wie man MXE installieren kann ...
-```bash
-cd ~
-git clone https://github.com/mxe/mxe.git
-cd mxe
-make MXE_TARGETS='x86_64-w64-mingw32.static i686-w64-mingw32.static x86_64-w64-mingw32.shared i686-w64-mingw32.shared' gcc -j 4 JOBS=2
-```
-Alle Bibliotheken werden Analog erstellt. Also statt gcc einfach den Namen der Bibliothek einsetzen.
 
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
@@ -20,7 +11,7 @@ Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * ffmpeg
 
 ### Hinweis bei QUAZIP !!
-In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss folgende Datei angepasst werden.
+In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss, vor dem erstellen, folgende Datei angepasst werden.
 
 [mxe_pfad]/src/quazip.mk
 ```bash
@@ -33,6 +24,14 @@ sowie
 [NEU] cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt/bin/qmake' '$(SOURCE_DIR)' \
 ```
 Erst danach quazip mit MXE erstellen.
+
+Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libaries) ...
+```bash
+cd ~
+git clone https://github.com/mxe/mxe.git
+cd mxe
+make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
+```
 
 Nun kann Emu64 für Windows kompiliert werden ...
 ```bash
