@@ -41,7 +41,7 @@ cd emu64
 mkdir build-win-x64
 cd build-win-x64
 [mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=./install-win-x64 -DWIN32_STATIC_BUILD=TRUE
-make
+make -j8
 make install
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
