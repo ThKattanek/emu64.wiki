@@ -1,4 +1,3 @@
-### Diese Seite befindet sich noch im Aufbau
 Installieren Sie bitte MXE auf ihren System. Folgen Sie dazu den Anweisungen auf der MXE Homepage ...
 
 [MXE Introduction](http://mxe.cc/#introduction)
