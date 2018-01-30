@@ -25,7 +25,7 @@ sowie
 ```
 Erst danach quazip mit MXE erstellen.
 
-Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libraries) ...
+Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libraries)
 ```bash
 cd ~
 git clone https://github.com/mxe/mxe.git
@@ -33,7 +33,7 @@ cd mxe
 make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
 ```
 
-Nun kann Emu64 für Windows kompiliert werden ...
+Nun kann Emu64 für Windows kompiliert werden (Hier eine 64Bit Static Version)
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
