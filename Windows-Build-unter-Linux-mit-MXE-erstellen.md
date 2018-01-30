@@ -25,7 +25,7 @@ sowie
 ```
 Erst danach quazip mit MXE erstellen.
 
-Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libaries) ...
+Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libraries) ...
 ```bash
 cd ~
 git clone https://github.com/mxe/mxe.git
@@ -38,14 +38,20 @@ Nun kann Emu64 für Windows kompiliert werden ...
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
 cd emu64
-mkdir build
-cd build
-[mxe_pfad]/usr/bin/x86_64-w64-mingw32.shared-cmake ..
+mkdir build-win-x64
+cd build-win-x64
+[mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=./install-win-x64 -DWIN32_STATIC_BUILD=TRUE
 make
+make install
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
+Nach 'make install' befindet sich im build Verzeichnis ein weiteres Verzeichnis namens 'install-win-x64'.
+Hier befindet sich eine Lauffähige Emu64 Version, die auch so weitergegeben werden kann.
+
 Folgende cmake Varianten kann man mit MXE verwenden.
 * i686-w64-mingw32.shared-cmake    32Bit Version mit dynamisch gelinkten Bibliotheken
 * x86_64-w64-mingw32.shared-cmake  64Bit Version mit dynamisch gelinkten Bibliotheken
 * i686-w64-mingw32.static-cmake    32Bit Version mit statisch gelinkten Bibliotheken
 * x86_64-w64-mingw32.static-cmake  64Bit Version mit statisch gelinkten Bibliotheken
+
+Wichtig !! Bei den dynamisch gelinkten Bibliotheken müssen noch die DLL's ins 'install' Verzeichnis kopiert werden.
