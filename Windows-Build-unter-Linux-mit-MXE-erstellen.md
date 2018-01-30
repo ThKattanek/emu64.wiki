@@ -13,7 +13,6 @@ make MXE_TARGETS='x86_64-w64-mingw32.static i686-w64-mingw32.static x86_64-w64-m
 Alle Bibliotheken werden Analog erstellt. Also statt gcc einfach den Namen der Bibliothek einsetzen.
 
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
-* cc
 * qt
 * sdl2
 * sdl2_image
