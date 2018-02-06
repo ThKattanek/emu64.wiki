@@ -43,7 +43,7 @@ Hier zeige ich am Beispiel wie das Skript benutzt wird. MXE liegt dazu im Homeve
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
 cd emu64
-./crossbuild-win-releases.sh ~/MXE
+./crossbuild-win-releases.sh ~/mxe
 ```
 Nachdem dann alles erstellt wurde, befindet sich in emu64 ein neues Verzeichnis 'public_release'. Darin befinden sich die beiden Emu64 Versionen (x32/x64) als 7zip.
 
@@ -63,11 +63,3 @@ make install
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
 Nach 'make install' befindet sich im build Verzeichnis ein weiteres Verzeichnis namens 'emu64-win-x64'.
 Hier befindet sich eine Lauffähige Emu64 Version, die auch so weitergegeben werden kann.
-
-Folgende cmake Varianten kann man mit MXE verwenden.
-* i686-w64-mingw32.shared-cmake    32Bit Version mit dynamisch gelinkten Bibliotheken
-* x86_64-w64-mingw32.shared-cmake  64Bit Version mit dynamisch gelinkten Bibliotheken
-* i686-w64-mingw32.static-cmake    32Bit Version mit statisch gelinkten Bibliotheken
-* x86_64-w64-mingw32.static-cmake  64Bit Version mit statisch gelinkten Bibliotheken
-
-Wichtig !! Bei den dynamisch gelinkten Bibliotheken müssen noch die DLL's ins 'emu64-win-x64' Verzeichnis kopiert werden.
