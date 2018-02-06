@@ -39,10 +39,9 @@ git clone https://github.com/ThKattanek/emu64.git
 cd emu64
 mkdir build-win-x64
 cd build-win-x64
-[mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=./install-win-x64 -DWIN32_STATIC_BUILD=TRUE
+[mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=../install-win-x64 -DWIN32_STATIC_BUILD=TRUE
 make -j8
 make install
 ```
 Für [mxe_pfad] muss der Ort stehen wo ihr euer MXE abgelegt habt.
-Nach 'make install' befindet sich im build Verzeichnis ein weiteres Verzeichnis namens 'emu64-win-x64'.
-Hier befindet sich eine Lauffähige Emu64 Version, die auch so weitergegeben werden kann.
+Nach 'make install' befindet sich neben dem build-win-x64 noch ein weiteres Verzeichnis Namens 'emu64-win-x64' im emu64 Verzeichnis. Hier befindet sich eine Lauffähige Emu64 Version, die auch so weitergegeben werden kann.
