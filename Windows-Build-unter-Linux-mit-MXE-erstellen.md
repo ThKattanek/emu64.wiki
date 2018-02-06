@@ -1,13 +1,17 @@
-Installieren Sie bitte MXE auf ihren System. Folgen Sie dazu den Anweisungen auf der MXE Homepage ...
+# Diese Seite befindet sich noch im Aufbau !!
+Installieren Sie bitte MXE auf ihren System. Beachten Sie dazu auch die Hinweise auf der MXE Homepage.
 
 [MXE Introduction](http://mxe.cc/#introduction)
 
-##### Bitte das letzte offizielle Build nehmen !
-##### Stand 06.02.2018 --> build-2017-02-11
-```bash
-git checkout tags/build-2017-02-11
-```
+##### Bitte das letzte offizielle stable-build auschecken ! (build-2017-02-11). Es gibt noch Probleme mit dem aktuellen MXE Snapshot !
 
+```bash
+cd ~
+git clone https://github.com/mxe/mxe.git
+cd mxe
+git checkout tags/build-2017-02-11
+make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
+```
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
 * sdl2
@@ -30,14 +34,6 @@ sowie
 ```
 Erst danach quazip mit MXE erstellen.
 
-Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. aller benötigten libraries)
-```bash
-cd ~
-git clone https://github.com/mxe/mxe.git
-cd mxe
-git checkout tags/build-2017-02-11
-make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
-```
 ### Nun kann Emu64 erstellt werden
 Ich empfehle es, das mit dem bei gelegten Skript zu erledigen. Es kompiliert, stellt die Daten zusammen und komprimiert ein fertiges 7zip Archiv zusammen. Zusätzlich zu MXE wird also noch 7zip benötigt.
 
