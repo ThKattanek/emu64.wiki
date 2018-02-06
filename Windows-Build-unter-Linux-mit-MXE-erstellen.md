@@ -1,39 +1,22 @@
 # Diese Seite befindet sich noch im Aufbau !!
+
+### MXE einrichten
 Installieren Sie bitte MXE auf ihren System. Beachten Sie dazu auch die Hinweise auf der MXE Homepage.
 
 [MXE Introduction](http://mxe.cc/#introduction)
 
 ##### Bitte das letzte offizielle stable-build auschecken ! (build-2017-02-11). Es gibt noch Probleme mit dem aktuellen MXE Snapshot !
 
-```bash
-cd ~
-git clone https://github.com/mxe/mxe.git
-cd mxe
-git checkout tags/build-2017-02-11
-make download-qt download-sdl2 download-sdl2_image download-ffmpeg -j4
-make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image ffmpeg -j 4 JOBS=2
-```
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
 * sdl2
 * sdl2_image
-* quazip (Hinweis unten beachten !!)
 * ffmpeg
+* quazip (in dieser MXE Version muss es von Hand kompiliert werden. Macht das mxe_install.sh selbstständig.)
 
-### Hinweis bei QUAZIP !!
-In der Standardversion von quazip im MXE wird eine Version für qt5 erstellt. Somit wird dann auch Qt5Core.dll benötigt. Um dieses zu unterbinden und quazip mit Qt4 zu benutzen muss, vor dem erstellen, folgende Datei angepasst werden.
-
-[mxe_pfad]/src/quazip.mk
-```bash
-[ALT] $(PKG)_DEPS     := cc qtbase zlib
-[NEU] $(PKG)_DEPS     := cc qt zlib
-```
-sowie
-```bash
-[ALT] cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt5/bin/qmake' '$(SOURCE_DIR)' \
-[NEU] cd '$(BUILD_DIR)' && '$(PREFIX)/$(TARGET)/qt/bin/qmake' '$(SOURCE_DIR)' \
-```
-Erst danach quazip mit MXE erstellen.
+### --> "mxe_install.sh" hilft
+Damit man nicht alles von Hand installieren muss habe ich deshalb ein Bashscript erstellt (mxe_install.sh).
+Mann kann es in der Konsole direkt unter emu64 ausführen. Es wird im Homeverzeichnis des aktuelle Users ein neues Verzeichnis "mxe" erstellt. Es werden alle i686 + x86_64 Static Lib erstellt die Emu64 benötigt. Nach einiger Zeit ist dann alles fertig und Emu64 Win kann kompiliert werden.
 
 ### Nun kann Emu64 erstellt werden
 Ich empfehle es, das mit dem bei gelegten Skript zu erledigen. Es kompiliert, stellt die Daten zusammen und komprimiert ein fertiges 7zip Archiv zusammen. Zusätzlich zu MXE wird also noch 7zip benötigt.
