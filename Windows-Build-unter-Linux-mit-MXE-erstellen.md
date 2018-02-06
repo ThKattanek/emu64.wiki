@@ -38,6 +38,7 @@ Hier zeige ich am Beispiel wie das Skript benutzt wird. MXE liegt dazu im Homeve
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
+git checkout tags/build-2017-02-11
 cd emu64
 ./crossbuild-win-releases.sh ~/MXE
 ```
