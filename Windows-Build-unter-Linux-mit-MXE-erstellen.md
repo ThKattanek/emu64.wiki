@@ -1,5 +1,3 @@
-# Diese Seite befindet sich noch im Aufbau !!
-
 ### MXE einrichten
 Installieren Sie bitte MXE auf ihren System. Beachten Sie dazu auch die Hinweise auf der MXE Homepage.
 
