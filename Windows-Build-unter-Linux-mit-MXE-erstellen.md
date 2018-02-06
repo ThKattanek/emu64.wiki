@@ -2,6 +2,12 @@ Installieren Sie bitte MXE auf ihren System. Folgen Sie dazu den Anweisungen auf
 
 [MXE Introduction](http://mxe.cc/#introduction)
 
+##### Bitte das letzte offizielle Build nehmen !
+##### Stand 06.02.2018 --> build-2017-02-11
+```bash
+git checkout tags/build-2017-02-11
+```
+
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
 * sdl2
