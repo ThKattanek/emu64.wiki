@@ -12,7 +12,7 @@ Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * ffmpeg
 * quazip (in dieser MXE Version muss es von Hand kompiliert werden. Macht das mxe_install.sh selbstständig.)
 
-### >>> "mxe_install.sh" hilft
+### >>> "mxe_install.sh" hilft dir ...
 Damit man nicht alles von Hand installieren muss habe ich deshalb ein Bashscript erstellt (mxe_install.sh).
 Mann kann es in der Konsole direkt unter emu64 ausführen. Es wird im Homeverzeichnis des aktuelle Users ein neues Verzeichnis "mxe" erstellt. Es werden alle i686 + x86_64 Static Lib erstellt die Emu64 benötigt. Nach einiger Zeit ist dann alles fertig und Emu64 Win kann kompiliert werden.
 
