@@ -10,7 +10,8 @@ cd ~
 git clone https://github.com/mxe/mxe.git
 cd mxe
 git checkout tags/build-2017-02-11
-make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
+make download-qt download-sdl2 download-sdl2_image download-ffmpeg -j4
+make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image ffmpeg -j 4 JOBS=2
 ```
 Folgende Bibliotheken müssen unter MXE bereitstehen ...
 * qt
