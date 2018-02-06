@@ -29,6 +29,7 @@ Beispiel wie man MXE für eine 32Bit static binary installieren kann (inkl. alle
 cd ~
 git clone https://github.com/mxe/mxe.git
 cd mxe
+git checkout tags/build-2017-02-11
 make MXE_TARGETS='i686-w64-mingw32.static' qt sdl2 sdl2_image quazip ffmpeg -j 4 JOBS=2
 ```
 ### Nun kann Emu64 erstellt werden
@@ -38,7 +39,6 @@ Hier zeige ich am Beispiel wie das Skript benutzt wird. MXE liegt dazu im Homeve
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
-git checkout tags/build-2017-02-11
 cd emu64
 ./crossbuild-win-releases.sh ~/MXE
 ```
