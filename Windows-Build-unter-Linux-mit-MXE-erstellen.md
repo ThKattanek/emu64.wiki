@@ -39,7 +39,7 @@ git clone https://github.com/ThKattanek/emu64.git
 cd emu64
 mkdir build-win-x64
 cd build-win-x64
-[mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=./install_win_x64 -DWIN32_STATIC_BUILD=TRUE
+[mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=./install-win-x64 -DWIN32_STATIC_BUILD=TRUE
 make -j8
 make install
 ```
