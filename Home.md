@@ -1,9 +1,9 @@
 # Emu64 Development Snapshot (DE / EN)
 
 ## Wichtig ! Bitte unbedingt lesen ! ##
-Hier findest du immer den aktuellen Entwicklungsstand des Emu64. Das sind aber keine offiziellen und keine getesteten Versionen, jedoch stets auf dem aktuellen Entwicklungsstand. Für diese Snapshots hier wird es auch meinerseits keinen Support geben, dafür gibt es die offiziellen Emu64 Versionen und das Forum. Wer auf Nummer sicher gehen will benutzt bitte die offiziellen Versionen von [emu64.de][]. Fehlermeldungen und Verbesserungsvorschläge für diese Snapshots können Sie hier, unter Issues / Tickets (Issue-Tracking-System) einstellen und sind erwünscht und nötig. Diese fließen dann auch kurzfristig mit in den nächsten Snapshots mit ein, und somit auch in eine neue offizielle Emu64 Version. Es wird keine Rubrik für diese Versionen hier, im Emu64 Forum geben. Das offizielle Emu64 Forum ist Ausschließlich für getestete und offizielle Versionen.
+Hier findest du immer den aktuellen Entwicklungsstand des Emu64. Das sind aber keine offiziellen und keine getesteten Versionen, jedoch stets auf dem aktuellen Entwicklungsstand. Für diese Snapshots hier wird es auch meinerseits keinen Support geben, dafür gibt es die offiziellen Emu64 Versionen und das Forum. Wer auf Nummer sicher gehen will benutzt bitte die offiziellen Versionen von [emu64-projekt.de][]. Fehlermeldungen und Verbesserungsvorschläge für diese Snapshots können Sie hier, unter Issues / Tickets (Issue-Tracking-System) einstellen und sind erwünscht und nötig. Diese fließen dann auch kurzfristig mit in den nächsten Snapshots mit ein, und somit auch in eine neue offizielle Emu64 Version. Es wird keine Rubrik für diese Versionen hier, im Emu64 Forum geben. Das offizielle Emu64 Forum ist Ausschließlich für getestete und offizielle Versionen.
 
-[emu64.de]: http://www.emu64.de
+[emu64-projekt.de]: http://www.emu64-projekt.de
 
 ## Version 5.0.15
 Update: 02.04.2017
