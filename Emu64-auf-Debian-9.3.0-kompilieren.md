@@ -19,8 +19,8 @@ Nun kann Emu64 kompiliert und installiert werden ...
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
-git checkout 5.0.16
 cd emu64
+git checkout 5.0.16
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
