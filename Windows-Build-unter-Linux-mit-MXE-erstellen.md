@@ -23,6 +23,7 @@ Hier zeige ich am Beispiel wie das Skript benutzt wird. MXE liegt dazu im Homeve
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
+git checkout 5.0.16
 cd emu64
 ./crossbuild-win-releases.sh ~/mxe
 ```
@@ -34,6 +35,7 @@ Easy .. !
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
+git checkout 5.0.16
 cd emu64
 mkdir build-win-x64
 cd build-win-x64
