@@ -23,8 +23,8 @@ Hier zeige ich am Beispiel wie das Skript benutzt wird. MXE liegt dazu im Homeve
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
-git checkout 5.0.16
 cd emu64
+git checkout 5.0.16
 ./crossbuild-win-releases.sh ~/mxe
 ```
 Nachdem dann alles erstellt wurde, befindet sich in emu64 ein neues Verzeichnis 'public_release'. Darin befinden sich die beiden Emu64 Versionen (x32/x64) als 7zip.
@@ -35,8 +35,8 @@ Easy .. !
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
-git checkout 5.0.16
 cd emu64
+git checkout 5.0.16
 mkdir build-win-x64
 cd build-win-x64
 [mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-cmake .. -DCMAKE_INSTALL_PREFIX=../install-win-x64 -DWIN32_STATIC_BUILD=TRUE
