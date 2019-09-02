@@ -34,6 +34,7 @@ cd emu64
 git checkout 5.0.17
 mkdir build-win-x64
 cd build-win-x64
+[mxe_pfad]/usr/x86_64-w64-mingw32.static/qt5/bin/lrelease ../src/src.pro
 [mxe_pfad]/usr/bin/x86_64-w64-mingw32.static-qmake-qt5 .. PREFIX="../install-win-x64"
 make -j8
 make install
