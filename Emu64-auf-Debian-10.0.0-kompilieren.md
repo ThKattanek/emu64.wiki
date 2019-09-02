@@ -23,6 +23,7 @@ cd emu64
 git checkout 5.0.17
 mkdir build
 cd build
+lrelease ../src/src.pro
 qmake .. PREFIX="/usr/local"
 make
 sudo make install
