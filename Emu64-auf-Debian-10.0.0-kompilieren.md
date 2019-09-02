@@ -1,21 +1,9 @@
 Installieren Sie alle folgende Pakete ...
 
 ```bash
-apt install build-essential
-apt install git
-apt install qttools5-dev
-apt install qt5-default
-apt install libsdl2-dev
-apt install libsdl2-image-dev
-apt install libpng-dev
-apt install libavcodec-dev
-apt install libavutil-dev
-apt install libswresample-dev
-apt install libavformat-dev
-apt install libswscale-dev
-apt install libquazip5-dev
+apt install build-essential git qttools5-dev qt5-default libsdl2-dev libsdl2-image-dev libpng-dev libavcodec-dev libavutil-dev libswresample-dev libavformat-dev libswscale-dev libquazip5-dev
 ```
-Nun kann Emu64 kompiliert und installiert werden ...
+Nun kann Emu64 runtergeladen, kompiliert und installiert werden ...
 ```bash
 cd ~
 git clone https://github.com/ThKattanek/emu64.git
