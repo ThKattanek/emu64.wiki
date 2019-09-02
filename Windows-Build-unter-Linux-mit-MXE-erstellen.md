@@ -25,7 +25,7 @@ Nachdem dann alles erstellt wurde, befindet sich in emu64 ein neues Verzeichnis 
 
 Easy .. !
 
-### Und hier das ganze von Hand (Hier eine 64Bit Static Version)
+### Und hier das ganze von Hand (Hier eine 64-bit Static Version)
 ```bash
 export PATH=[mxe_pfad]/usr/bin:$PATH
 cd ~
